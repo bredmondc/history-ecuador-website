@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>History of Ecuador</title>
-<meta name="description" content="A lesson on the history of Ecuador in clear B2 English, with key words, a timeline and a short quiz.">
+<meta name="description" content="A lesson on the history of Ecuador in clear B2 English, with key words, a timeline, references and a short quiz.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <style>
@@ -77,6 +77,16 @@ fieldset label{display:flex;gap:10px;padding:5px 0;clear:both;cursor:pointer}
 button{font:600 1rem var(--ui);padding:10px 20px;border:2px solid var(--link);background:var(--link);color:var(--paper);cursor:pointer;margin-right:8px}
 button[type=reset]{background:transparent;color:var(--link)}
 #score{font:700 1.1rem var(--ui);min-height:1.6em}
+.toc li.era{font-weight:700;color:var(--muted);padding:12px 0 2px;border-bottom:1px solid var(--rule)}
+.cite{font:600 .75rem var(--ui);vertical-align:super;text-decoration:none;margin-left:2px}
+.note{background:var(--tint);border-left:4px solid var(--navy);padding:10px 14px;font:1rem/1.5 var(--ui)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font:1rem/1.45 var(--ui);margin-top:16px}
+th,td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--rule)}
+th{background:var(--tint)}
+.refs li{margin:8px 0;overflow-wrap:anywhere}
+.refs li:target{background:var(--tint)}
+h2,h3,li{scroll-margin-top:16px}
 footer{border-top:1px solid var(--rule);margin-top:40px;padding-top:12px;font:.93rem/1.5 var(--ui);color:var(--muted)}
 @media (max-width:1080px){.page{grid-template-columns:200px minmax(0,1fr)} aside.facts{grid-column:2;grid-row:2} nav.toc{grid-row:1/span 2}}
 @media (max-width:760px){
@@ -87,7 +97,7 @@ footer{border-top:1px solid var(--rule);margin-top:40px;padding-top:12px;font:.9
 }
 </style>
 </head>
-<body>
+<body id="top">
 <header class="mast"><div><strong>The Study Encyclopedia</strong><span>World history for learners · English level B2</span></div></header>
 
 <div class="page">
@@ -95,28 +105,41 @@ footer{border-top:1px solid var(--rule);margin-top:40px;padding-top:12px;font:.9
   <h2>Contents</h2>
   <ol>
     <li><a href="#land">The land</a></li>
+    <li class="era">Aboriginal era</li>
     <li><a href="#early">Early peoples</a></li>
     <li><a href="#inca">The Inca conquest</a></li>
-    <li><a href="#colony">Spanish colonial rule</a></li>
-    <li><a href="#independence">Independence</a></li>
-    <li><a href="#republic">The young republic</a></li>
-    <li><a href="#century">The 20th century</a></li>
-    <li><a href="#today">Ecuador since 1996</a></li>
+    <li class="era">Colonial era</li>
+    <li><a href="#conquest">The Spanish conquest</a></li>
+    <li><a href="#colony">Colonial society</a></li>
+    <li><a href="#late">Crisis and new ideas</a></li>
+    <li class="era">Independence</li>
+    <li><a href="#independence">Independence and Gran Colombia</a></li>
+    <li class="era">Republican era</li>
+    <li><a href="#republic">Building a state</a></li>
+    <li><a href="#liberal">Cacao and Liberal Revolution</a></li>
+    <li><a href="#crisis">Crisis and the masses</a></li>
+    <li><a href="#boom">Bananas, reform and oil</a></li>
+    <li><a href="#democracy">Democracy and debt</a></li>
+    <li><a href="#today">Since 2007</a></li>
+    <li class="era">Study tools</li>
+    <li><a href="#people">Key people</a></li>
     <li><a href="#timeline">Timeline</a></li>
     <li><a href="#quiz">Check your understanding</a></li>
+    <li><a href="#refs">References and credits</a></li>
   </ol>
 </nav>
 
 <article>
 <h1>History of Ecuador</h1>
-<p class="meta">Reference article for students · Reading time about 15 minutes · Updated December 2026</p>
-<p class="lead"><strong>Ecuador</strong> is a country in northwestern South America, between Colombia and Peru, on the Pacific Ocean. Its name is the Spanish word for “equator”, the imaginary line that crosses the country. Its history includes ancient cultures, the Inca Empire, almost 300 years of Spanish rule and about two centuries as a republic.</p>
+<p class="meta">By Barry Redmond · Reference article for students · Reading time about 25 minutes · Updated December 2026</p>
+<p class="lead"><strong>Ecuador</strong> is a country in northwestern South America, between Colombia and Peru, on the Pacific Ocean. People have lived here for about 12,000 years. This article follows the three great eras used by the historian Enrique Ayala Mora: the <strong>Aboriginal</strong>, <strong>Colonial</strong> and <strong>Republican</strong> eras, with Independence as the bridge between the last two.<a class="cite" href="#r1">[1]</a></p>
 
 <div class="goals">
   <h2>After reading, you should be able to:</h2>
   <ul>
     <li>describe the main periods of Ecuador’s history in the correct order;</li>
-    <li>explain how geography shaped the way people lived and worked;</li>
+    <li>explain how geography and the economy shaped the way people lived;</li>
+    <li>compare the experiences of different social groups;</li>
     <li>discuss why the country has often had political and economic change.</li>
   </ul>
 </div>
@@ -133,141 +156,238 @@ footer{border-top:1px solid var(--rule);margin-top:40px;padding-top:12px;font:.9
 </svg>
 <figcaption>A simple side view of the four regions from west to east. It is not drawn to scale.</figcaption>
 </figure>
-<p>These regions matter for history. Mountains made travel difficult, so the coast and the highlands developed different economies and political ideas. The rivalry between Quito and the port city of Guayaquil appears many times in this story.</p>
+<p>Regional differences are one of the great themes of this history. When the republic began, its regions traded more with their neighbours abroad than with each other. Ayala Mora argues that this regional character should be seen as a valuable part of national identity, not only as a problem.<a class="cite" href="#r1">[1]</a></p>
 <p class="think"><b>Think about it</b>How can mountains affect the unity of a country?</p>
 
 <h2 id="early">Early peoples</h2>
-<p class="when">About 10,000 years ago to the 1400s</p>
-<p>People have lived in this area for more than 10,000 years. The first groups hunted, fished and collected plants. Later, they learned to farm crops such as maize (corn) and cassava.</p>
-<p>The <strong>Valdivia culture</strong>, on the coast, began around 3500 BCE. It produced some of the oldest pottery in the Americas, including small female figures. In the southern Amazon, scientists have found some of the earliest known evidence of people using cacao, the plant used to make chocolate.</p>
-<p>Many societies developed later. The people of La Tolita made fine objects from gold and even worked with platinum. The Manteño sailed large rafts made of balsa wood and traded along the Pacific coast. A red-orange sea shell called <em>Spondylus</em> was especially valuable. In the highlands, groups such as the Cañari built strong local communities.</p>
+<p class="when">About 10,000 BCE to the 1400s</p>
+<h3>Hunters and first farmers</h3>
+<p>The first inhabitants were hunters and gatherers who moved in small groups. At <strong>El Inga</strong>, near Quito, archaeologists have found many stone tools, some made of obsidian, a natural volcanic glass. On the coast, the best-studied site is <strong>Las Vegas</strong>, on the Santa Elena Peninsula, where people also fished and began to farm.</p>
+<p>Over thousands of years, people learned to grow cassava, maize (corn) and later potatoes. They developed farming terraces and irrigation channels. Food surpluses allowed villages to grow and some people to specialise in other work.</p>
+<h3>Valdivia and later cultures</h3>
+<p>The <strong>Valdivia culture</strong> appeared on the southern coast around 3500 BCE. It is famous for its pottery, especially small female figures often called “Venus” figures. Valdivia people already exchanged goods between different environments. Later came cultures such as Machalilla and Chorrera on the coast, Cotocollao in the highlands, and the Pastaza phase in the Amazon. By the start of the Common Era, there were larger societies such as <strong>La Tolita</strong>, Bahía, Guangala and Jambelí, with skilled work in pottery and metal.</p>
+<h3>Chiefdoms</h3>
+<p>From about 500 CE, communities joined into <strong>chiefdoms</strong> through alliances, war and family ties. Land was mainly held in common, but social differences were growing and some leaders inherited their power. Examples include the Caranqui, Cayambe and Otavalo in the north, the Puruhá in the central highlands, the Cañari in the south, and the Manteño and Huancavilca on the coast.</p>
+<p>An old account by the priest Juan de Velasco describes a “Kingdom of Quito” that ruled most of the territory. Ayala Mora concludes that such a single kingdom did not exist, although Velasco’s work is still an important classic.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
-  <div><dt>pottery:</dt> <dd>pots and other objects made from baked clay</dd></div>
-  <div><dt>BCE:</dt> <dd>“Before the Common Era”, meaning before the year 1</dd></div>
-  <div><dt>evidence:</dt> <dd>facts or objects that show something is true</dd></div>
+  <div><dt>surplus:</dt> <dd>more than is needed, so that it can be stored or exchanged</dd></div>
+  <div><dt>chiefdom:</dt> <dd>a society led by a chief, smaller and simpler than a state</dd></div>
+  <div><dt>BCE / CE:</dt> <dd>Before the Common Era / Common Era</dd></div>
 </dl>
-<p class="think"><b>Think about it</b>What can pottery and shells tell us about people who left no written books?</p>
+<p class="think"><b>Think about it</b>What can tools and pottery tell us about people who left no written books?</p>
 
 <h2 id="inca">The Inca conquest</h2>
-<p class="when">About 1460 to 1532</p>
-<p>In the second half of the 1400s, the <strong>Inca Empire</strong>, based in Peru, moved north. Local peoples, including the Cañari, fought back for many years. The Inca finally took control under Túpac Yupanqui and his son Huayna Capac. They built roads and forts and spread their language, Quechua. A related language, Kichwa, is still spoken in Ecuador today.</p>
-<p>Inca rule in this region was short. After Huayna Capac died, two of his sons, <strong>Atahualpa</strong> and <strong>Huáscar</strong>, fought a civil war for power. Atahualpa won, but the war left the empire weak and divided just as the Spanish arrived.</p>
+<p class="when">About 1470 to 1532</p>
+<p>In the late 1400s, the <strong>Inca Empire</strong>, based in today’s Peru, moved north. <strong>Túpac Yupanqui</strong> used both war and alliances to control peoples such as the Paltas and Cañari. His son <strong>Huayna Cápac</strong>, born in Tomebamba (today’s Cuenca), continued the conquest. The strongest resistance came from the Caranqui and Cayambe. The Inca controlled only part of the coast and did not really conquer the Amazon.</p>
+<p>The Inca kept many local customs and leaders, but made communities give labour and goods to the empire. They built roads and irrigation systems and spread the Quechua language, related to today’s <strong>Kichwa</strong>. Their rule lasted only about 80 years in the south and 40 in the north, yet it had a deep influence. Quito and Tomebamba became major centres of the empire.</p>
+<p>Huayna Cápac died around 1528. His sons <strong>Huáscar</strong>, supported in Cuzco, and <strong>Atahualpa</strong>, strong in the north, fought for power. Atahualpa won, but the Spanish had already entered the empire.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
   <div><dt>empire:</dt> <dd>many lands and peoples ruled by one government</dd></div>
   <div><dt>civil war:</dt> <dd>a war between groups in the same country or state</dd></div>
 </dl>
 
-<h2 id="colony">Spanish colonial rule</h2>
-<p class="when">1532 to 1809</p>
-<p>In 1532, Francisco Pizarro captured Atahualpa, who was executed the following year. The Inca general Rumiñahui continued to resist and destroyed much of Quito so that the Spanish could not use it. In 1534, Sebastián de Benalcázar founded a Spanish city there. In 1541–42, an expedition that started in Quito led Francisco de Orellana to travel the length of the Amazon River.</p>
-<p>In 1563, Spain created the <strong>Real Audiencia of Quito</strong>, a high court that also governed the territory. Spanish settlers controlled much of the land. Many Indigenous people were forced to work on farms and in textile workshops, and European diseases killed large numbers of them. Enslaved Africans and their descendants also worked in the colony, and Afro-Ecuadorian communities became an important part of society.</p>
-<p>Colonial Quito became a centre of religion and art. Artists of the <strong>Quito School</strong> mixed European and local styles in painting and sculpture. In 1736, a French scientific mission arrived to measure the Earth near the equator. Later, the writer and doctor Eugenio Espejo criticised colonial society and encouraged new ideas.</p>
+<h2 id="conquest">The Spanish conquest</h2>
+<p class="when">1526 to 1590s</p>
+<p>Spanish ships reached the coast of today’s Ecuador in 1526. In 1532, <strong>Francisco Pizarro</strong> captured Atahualpa at Cajamarca. The Spanish demanded a huge payment for his freedom, but executed him in 1533. The general <strong>Rumiñahui</strong> led resistance in the north and was later killed. In 1534 the Spanish founded a city near today’s Riobamba, and on 6 December <strong>Sebastián de Benalcázar</strong> took control of the ruined site of Quito. In 1542 an expedition that had left Quito, led on the river by <strong>Francisco de Orellana</strong>, reached the Amazon.</p>
+<h3>Why did the empire fall so quickly?</h3>
+<p>Ayala Mora rejects the idea that the Spanish won because they were superior. He points to the civil war and tensions inside the empire, the many Indigenous groups who joined the Spanish against the Inca, and the diseases that the invaders brought.<a class="cite" href="#r1">[1]</a></p>
+<h3>Seeing history “from below”</h3>
+<p>The conquest did not end Indigenous history. Communities resisted through uprisings and also by protecting their land, language, festivals and customs.</p>
+<h3>A new order</h3>
+<p>The conquerors also fought each other, and then fought the Spanish Crown for control. Under the <strong>encomienda</strong> system, a settler was given authority over a group of Indigenous people. He was expected to arrange their Christian teaching, and they had to work or pay him. In 1563 Spain created the <strong>Real Audiencia of Quito</strong>, a high court that also governed the territory.</p>
+<dl class="words">
+  <div><dt>the Crown:</dt> <dd>the government of a king or queen</dd></div>
+  <div><dt>to resist:</dt> <dd>to fight against someone or something</dd></div>
+</dl>
+<p class="think"><b>Think about it</b>Why does it matter whether we call 1492 a “discovery” or an “invasion”?</p>
+
+<h2 id="colony">Colonial society</h2>
+<p class="when">1590s to early 1700s</p>
+<h3>Textiles and forced labour</h3>
+<p>The Audiencia became a major supplier of cloth and food to the rich silver mines of Potosí, in today’s Bolivia. Textile workshops called <strong>obrajes</strong> grew quickly in the northern and central highlands. Under the <strong>mita</strong>, a system the Spanish adapted from the Inca, adult Indigenous men had to work for fixed periods. They received a wage, which they needed to pay taxes. In 1681 there were about 200 obrajes with almost 30,000 workers.</p>
+<h3>An unequal society</h3>
+<p>White people, especially those born in Spain, were at the top. <strong>Mestizos</strong>, of mixed Spanish and Indigenous family, held a middle but lower position. Indigenous people did most of the manual work. Enslaved Africans were at the bottom, although free Black and mixed communities in Esmeraldas kept some independence. Women faced discrimination at every level.</p>
+<h3>Church and culture</h3>
+<p>The Catholic Church controlled education and ideas and became the largest landowner in the Audiencia. It also supported a great period of art. Mestizo and Indigenous craftspeople did not simply copy European models: they added original features, making Quito an important centre of painting and sculpture.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
   <div><dt>colony:</dt> <dd>a territory controlled by a distant country</dd></div>
   <div><dt>Indigenous:</dt> <dd>belonging to the first peoples of a place</dd></div>
-  <div><dt>to resist:</dt> <dd>to fight against someone or something</dd></div>
+  <div><dt>craftspeople:</dt> <dd>workers with special skill in making things by hand</dd></div>
 </dl>
 <p class="think"><b>Think about it</b>Who gained from the colonial system, and who paid the cost?</p>
 
-<h2 id="independence">Independence</h2>
-<p class="when">1809 to 1830</p>
-<p>On <strong>10 August 1809</strong>, leaders in Quito formed their own government. Spanish forces soon defeated the movement, and many patriots were killed in August 1810. The idea of independence survived. On <strong>9 October 1820</strong>, Guayaquil declared itself free.</p>
-<p>The decisive event was the <strong>Battle of Pichincha</strong> on 24 May 1822. An army led by Antonio José de Sucre defeated Spanish forces on the slopes of a volcano above Quito. The territory then joined <strong>Gran Colombia</strong>, a large state connected with Simón Bolívar that also included today’s Colombia, Venezuela and Panama. Gran Colombia broke apart, and in 1830 Ecuador became a separate republic.</p>
+<h2 id="late">Crisis and new ideas</h2>
+<p class="when">Early 1700s to 1808</p>
+<p>The 1700s brought a deep crisis. Earthquakes and disease killed many people, the silver mines declined, and European cloth replaced cloth from Quito. New Spanish rulers, the Bourbons, introduced reforms to increase royal control and income.</p>
+<p>As textiles declined, large farming estates, or <strong>haciendas</strong>, became the centre of the highland economy, often taking community land. Many Indigenous workers became tied to estates by debt, a system called <strong>concertaje</strong>. On the coast, cacao exports grew.</p>
+<p>There was protest too. In 1765 people in Quito’s neighbourhoods rose against a government monopoly on alcohol and new tax controls, and there were many Indigenous uprisings. Ideas also changed. A French scientific mission came in the 1730s to measure the Earth. The Jesuit Juan de Velasco wrote a history of Quito in exile. <strong>Eugenio Espejo</strong>, a doctor and writer of Indigenous and African family background, criticised colonial society and published Quito’s first newspaper in 1792.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
-  <div><dt>independence:</dt> <dd>freedom from control by another country</dd></div>
-  <div><dt>decisive:</dt> <dd>deciding the final result</dd></div>
-  <div><dt>republic:</dt> <dd>a country without a king or queen, usually led by a president</dd></div>
+  <div><dt>monopoly:</dt> <dd>control of a product by only one seller</dd></div>
+  <div><dt>exile:</dt> <dd>being forced to live outside your country</dd></div>
 </dl>
 
-<h2 id="republic">The young republic</h2>
-<p class="when">1830 to 1912</p>
-<p>The first president, <strong>Juan José Flores</strong>, was a military officer born in Venezuela. The new country was unstable because regional leaders competed for power. In 1832 Ecuador claimed the Galápagos Islands, which Charles Darwin visited three years later. Slavery was abolished in the early 1850s.</p>
-<p>Two leaders represent very different visions. <strong>Gabriel García Moreno</strong>, a conservative who dominated politics from 1860 to 1875, expanded schools and roads and gave the Catholic Church great power. His rule was strict, and he was assassinated. <strong>Eloy Alfaro</strong> led the <strong>Liberal Revolution</strong> of 1895. His side separated the Church from the state, supported free public education and completed the railway between Guayaquil and Quito in 1908. Alfaro was killed by a mob in 1912.</p>
+<h2 id="independence">Independence and Gran Colombia</h2>
+<p class="when">1808 to 1830</p>
+<p>By 1800, local landowners and merchants had economic power but little political power. When Napoleon’s army entered Spain in 1808, this tension came into the open. On <strong>10 August 1809</strong>, leaders in Quito formed their own government, or Junta, which still claimed loyalty to the Spanish king. Manuela Cañizares was among those who took part. The Junta was weak and soon fell. On <strong>2 August 1810</strong>, royal troops killed many people, including imprisoned leaders. A second Junta was defeated in 1812.</p>
+<p>Not everyone saw this as their struggle. Many Indigenous people knew that the new leaders were often the same landowners who had repressed them. Some Black people joined the patriot armies because service could bring freedom from slavery.</p>
+<p>Guayaquil declared independence on <strong>9 October 1820</strong>, with the poet José Joaquín de Olmedo as a leading figure, and Cuenca followed on 3 November. Simón Bolívar sent General <strong>Antonio José de Sucre</strong>, who defeated royal forces at the <strong>Battle of Pichincha</strong> on 24 May 1822.</p>
+<p>The territory became the “District of the South” of <strong>Gran Colombia</strong>. It paid heavily for the continuing wars, and regional leaders disagreed with government policies. In 1830, as Gran Colombia broke apart, it became a separate state.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
-  <div><dt>conservative:</dt> <dd>preferring traditional values and slow change</dd></div>
-  <div><dt>liberal:</dt> <dd>here, supporting reform, free trade and less Church power</dd></div>
+  <div><dt>independence:</dt> <dd>freedom from control by another country</dd></div>
+  <div><dt>patriot:</dt> <dd>here, a supporter of independence</dd></div>
+  <div><dt>to repress:</dt> <dd>to control people by force</dd></div>
+</dl>
+<p class="think"><b>Think about it</b>Independence from Spain did not bring equality. Why not?</p>
+
+<h2 id="republic">Building a state</h2>
+<p class="when">1830 to 1895</p>
+<p>The new country took its name, Ecuador, from the equator. It was dominated by large landowners. Only a very small group of property-owning men could vote; women, people who could not read and people without property were excluded.</p>
+<h3>Flores and Urvina</h3>
+<p><strong>Juan José Flores</strong>, a general born in Venezuela, was the first president and controlled politics until 1845, when a revolt removed him. Ecuador claimed the Galápagos in 1832. In the 1850s, General <strong>José María Urvina</strong> ended slavery and the special tax paid by Indigenous people.</p>
+<h3>Crisis of 1859</h3>
+<p>In 1859 the country almost broke apart. Rival governments appeared in Quito, Guayaquil, Cuenca and Loja, while Peru blockaded the main port.</p>
+<h3>García Moreno</h3>
+<p><strong>Gabriel García Moreno</strong> reunited the country and dominated it from 1860 to 1875. He organised public finance, built roads and founded schools and the National Polytechnic School. He also ruled with severe repression and gave the Catholic Church control over education. A constitution under his rule required citizens to be Catholic. He was assassinated in 1875.</p>
+<h3>Cacao and change</h3>
+<p>A boom in cacao exports made Guayaquil’s merchants and bankers very powerful, while political power remained contested. The writer <strong>Juan Montalvo</strong> became the great voice of liberal ideas, and <strong>Juan León Mera</strong> wrote the words of the national anthem.<a class="cite" href="#r1">[1]</a></p>
+<dl class="words">
   <div><dt>to abolish:</dt> <dd>to officially end something</dd></div>
+  <div><dt>boom:</dt> <dd>a period of very fast economic growth</dd></div>
+</dl>
+
+<h2 id="liberal">Cacao and the Liberal Revolution</h2>
+<p class="when">1895 to 1925</p>
+<p>On <strong>5 June 1895</strong>, a movement in Guayaquil named <strong>Eloy Alfaro</strong> as leader, and the <strong>Liberal Revolution</strong> began. It had support from coastal fighters, craftspeople and middle-class thinkers, while merchants and bankers gained the most political power.</p>
+<p>The reforms separated Church and state, created secular public education and a civil register, and introduced civil marriage and divorce. Much Church land passed to the state. The railway between Guayaquil and Quito was completed in 1908. However, the revolution did not break up the great highland estates.</p>
+<p>The Liberals divided between supporters of Alfaro and of <strong>Leonidas Plaza</strong>. In January 1912 Alfaro and several companions were killed by a mob in Quito. Bankers then gained great influence. Around 1920 the cacao economy collapsed because of falling prices and plant disease. On <strong>15 November 1922</strong>, protesting workers in Guayaquil were shot, and hundreds died.<a class="cite" href="#r1">[1]</a></p>
+<dl class="words">
+  <div><dt>secular:</dt> <dd>not controlled by religion</dd></div>
+  <div><dt>mob:</dt> <dd>a large, violent crowd</dd></div>
 </dl>
 <p class="think"><b>Think about it</b>Compare García Moreno and Alfaro. What did each think a modern country needed?</p>
 
-<h2 id="century">The 20th century</h2>
-<p class="when">1912 to 1996</p>
-<h3>Crops, crisis and war</h3>
-<p>Cacao exports made some coastal families very rich, but plant disease and falling demand damaged the economy around 1920. In 1922, soldiers killed many striking workers in Guayaquil. In 1941, Ecuador fought a war with Peru. The <strong>Rio Protocol</strong> of 1942 gave Peru control of a large area of the Amazon that Ecuador had claimed, a loss that affected national feeling for decades.</p>
-<p>After the Second World War, <strong>bananas</strong> brought new growth, and Ecuador became a leading exporter. One politician, <strong>José María Velasco Ibarra</strong>, was president five times, although he completed only one of those terms.</p>
-<h3>Oil and democracy</h3>
-<p>Large oil reserves were found in the Amazon in 1967, and major exports began in 1972 under a military government. Oil paid for roads and services, but it also increased debt and damaged parts of the rainforest. Democracy returned in 1979 with a new constitution and President <strong>Jaime Roldós</strong>, who died in a plane crash in 1981.</p>
-<p>In 1990, a national <strong>Indigenous uprising</strong> showed that Indigenous organisations had become a powerful political force. A short conflict with Peru took place in 1995, and the two countries signed a final peace agreement in 1998.</p>
+<h2 id="crisis">Crisis and the masses</h2>
+<p class="when">1925 to 1948</p>
+<p>In July 1925, young military officers took power. Their reforms modernised the state and led to the creation of the <strong>Central Bank</strong>. A new constitution gave women the right to vote. Socialist and Communist parties were founded, and workers formed new unions.</p>
+<p><strong>José María Velasco Ibarra</strong>, a powerful speaker with a loyal popular following, first became president in the 1930s. He went on to hold the office five times. Politics was very unstable, with coups, short governments and accusations of electoral fraud.</p>
+<p>In 1941 Peru invaded, and Ecuador’s small, poorly equipped army was defeated. In January 1942 the <strong>Rio Protocol</strong> gave Peru large areas of the Amazon that Ecuador had claimed. In May 1944 a popular uprising, known as <strong>La Gloriosa</strong>, removed President Arroyo del Río. The same year saw the founding of the House of Ecuadorian Culture.</p>
+<p>This was also a rich period for culture, including the novelist <strong>Jorge Icaza</strong>, who wrote about the suffering of Indigenous people, and painters such as Kingman and Guayasamín.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
-  <div><dt>export:</dt> <dd>to sell goods to another country</dd></div>
-  <div><dt>debt:</dt> <dd>money that must be paid back</dd></div>
-  <div><dt>constitution:</dt> <dd>the basic laws of a country</dd></div>
+  <div><dt>coup:</dt> <dd>a sudden, illegal seizure of government</dd></div>
+  <div><dt>fraud:</dt> <dd>dishonest actions to gain something</dd></div>
 </dl>
 
-<h2 id="today">Ecuador since 1996</h2>
-<p class="when">1996 to 2026</p>
-<p>The years after 1996 were difficult. Three elected presidents were removed from power, in 1997, 2000 and 2005. A severe banking crisis in 1999 caused many families to lose their savings, and many Ecuadorians moved to other countries. In 2000, the government decided to replace the national currency, the sucre, with the <strong>US dollar</strong>.</p>
-<p><strong>Rafael Correa</strong> governed from 2007 to 2017. High oil income helped to pay for roads, schools and health care, and poverty fell. Critics said that he concentrated power and limited press freedom. The <strong>2008 constitution</strong> described Ecuador as a plurinational state and was the first in the world to recognise the <strong>rights of nature</strong>.</p>
-<p>Later governments faced economic problems, the COVID-19 pandemic, large protests and a sharp rise in violence linked to drug-trafficking groups. In 2023, President Guillermo Lasso dissolved the National Assembly, which led to early elections. In the same year, voters chose to stop oil drilling in part of Yasuní National Park, although putting this decision into practice has been slow.</p>
-<p><strong>Daniel Noboa</strong> won the 2023 election and was elected again in 2025. His government has made security a priority and has used the armed forces against criminal groups. Supporters see this as a necessary response, while critics are worried about human rights and the limits of government power. In November 2025, voters rejected all four of his referendum proposals, including allowing foreign military bases and starting work on a new constitution.</p>
+<h2 id="boom">Bananas, reform and oil</h2>
+<p class="when">1948 to 1979</p>
+<p>From the late 1940s, <strong>bananas</strong> brought growth, new farming areas and a larger middle class. Ecuador enjoyed unusual constitutional stability from 1948 to 1960, under presidents Galo Plaza, Velasco Ibarra and Camilo Ponce.</p>
+<p>When the banana economy weakened, social protest grew. A military government (1963–1966) approved the <strong>Agrarian Reform Law</strong> of 1964. Velasco returned in 1968, declared a dictatorship in 1970 and was removed by the military in 1972.</p>
+<p>Oil from the Oriente changed the country. Exports began in 1972, when world prices were rising, and Ecuador joined OPEC, the organisation of oil-exporting countries. The government of General Rodríguez Lara expanded the state, but the military period also brought repression, including the killing of sugar workers at AZTRA in 1977, and rising foreign debt. By the end of the 1970s most people lived in towns, and the Coast had more people than the Sierra.<a class="cite" href="#r1">[1]</a></p>
 <dl class="words">
+  <div><dt>agrarian reform:</dt> <dd>changes to who owns and works farmland</dd></div>
+  <div><dt>dictatorship:</dt> <dd>rule without democratic limits</dd></div>
+</dl>
+
+<h2 id="democracy">Democracy and debt</h2>
+<p class="when">1979 to 2006</p>
+<p>A new constitution brought democracy back in 1979, and it gave the vote to people who could not read. President <strong>Jaime Roldós</strong> died in a plane crash in 1981. Falling export income, debt and natural disasters then caused long economic difficulties. Several governments cut spending, raised prices or reduced the role of the state, which hit many families hard.</p>
+<p>In <strong>1990</strong> a great Indigenous uprising made Indigenous organisations a major political force. War with Peru broke out again in the Cenepa valley in 1995. A final peace agreement followed in 1998, confirming the 1942 border. A new constitution that year recognised the country’s diversity and widened the rights of Indigenous people, women and children.</p>
+<p>In 1999 the government of Jamil Mahuad froze bank accounts, affecting hundreds of thousands of people. The currency collapsed, and the government announced that the <strong>US dollar</strong> would replace the sucre. Mahuad was removed in January 2000. Many Ecuadorians emigrated to North America and Europe, and the money they sent home supported the economy. Two other presidents also lost office early: Abdalá Bucaram in 1997 and Lucio Gutiérrez in 2005.<a class="cite" href="#r1">[1]</a></p>
+<dl class="words">
+  <div><dt>debt:</dt> <dd>money that must be paid back</dd></div>
+  <div><dt>to emigrate:</dt> <dd>to leave your country to live in another</dd></div>
   <div><dt>currency:</dt> <dd>the money used in a country</dd></div>
-  <div><dt>plurinational:</dt> <dd>including several nations or peoples in one state</dd></div>
-  <div><dt>referendum:</dt> <dd>a direct vote by the people on a question</dd></div>
 </dl>
 <p class="think"><b>Think about it</b>What are the advantages and disadvantages of using another country’s currency?</p>
 
+<h2 id="today">Since 2007</h2>
+<p class="when">2007 to 2026</p>
+<p class="note">Ayala Mora’s book was published in 2008. Most of this section therefore comes from other knowledge and should be checked before formal use.</p>
+<p><strong>Rafael Correa</strong> took office in 2007. A constituent assembly in Montecristi wrote a new constitution, approved by voters in 2008.<a class="cite" href="#r1">[1]</a> It describes Ecuador as a plurinational state and recognises the <strong>rights of nature</strong>. High oil income helped to pay for roads, schools and health care, while critics said that Correa concentrated power and limited press freedom. He governed until 2017.</p>
+<p>Later governments faced economic problems, the COVID-19 pandemic, large protests and a sharp rise in violence linked to drug-trafficking groups. In 2023 President Guillermo Lasso dissolved the National Assembly, which led to early elections. In the same year, voters chose to stop oil drilling in part of Yasuní National Park.</p>
+<p><strong>Daniel Noboa</strong> won the 2023 election and was elected again in 2025.<a class="cite" href="#r2">[2]</a> His government has made security a priority and has used the armed forces against criminal groups. Supporters see this as necessary, while critics are worried about human rights and the limits of government power. In November 2025 voters rejected all four of his referendum proposals, including foreign military bases and a process for a new constitution.<a class="cite" href="#r3">[3]</a></p>
+<dl class="words">
+  <div><dt>plurinational:</dt> <dd>including several nations or peoples in one state</dd></div>
+  <div><dt>referendum:</dt> <dd>a direct vote by the people on a question</dd></div>
+</dl>
+
+<h2 id="people">Key people</h2>
+<div class="scroll"><table>
+  <thead><tr><th>Person</th><th>Why they matter</th></tr></thead>
+  <tbody>
+    <tr><td>Atahualpa</td><td>Inca ruler captured and executed by the Spanish</td></tr>
+    <tr><td>Rumiñahui</td><td>Leader of resistance in the north</td></tr>
+    <tr><td>Eugenio Espejo</td><td>Doctor, writer and critic of colonial society</td></tr>
+    <tr><td>Manuela Cañizares</td><td>Took part in the 1809 movement in Quito</td></tr>
+    <tr><td>Antonio José de Sucre</td><td>Won the Battle of Pichincha</td></tr>
+    <tr><td>Manuela Sáenz</td><td>From Quito; helped Bolívar escape an attempt to kill him</td></tr>
+    <tr><td>Gabriel García Moreno</td><td>Strict conservative who built up the state</td></tr>
+    <tr><td>Eloy Alfaro</td><td>Leader of the Liberal Revolution</td></tr>
+    <tr><td>J. M. Velasco Ibarra</td><td>Five times president</td></tr>
+    <tr><td>Jaime Roldós</td><td>First president after the return to democracy</td></tr>
+  </tbody>
+</table></div>
+
 <h2 id="timeline">Timeline</h2>
 <ol class="timeline">
+  <li><b>c. 10,000 BCE</b><span>Early human presence</span></li>
   <li><b>c. 3500 BCE</b><span>Valdivia culture begins on the coast</span></li>
-  <li><b>c. 1460–1500</b><span>The Inca conquer the region</span></li>
+  <li><b>c. 1470</b><span>Inca expansion reaches the region</span></li>
+  <li><b>1533</b><span>Atahualpa is executed</span></li>
   <li><b>1534</b><span>Spanish Quito is founded</span></li>
   <li><b>1563</b><span>Real Audiencia of Quito is created</span></li>
+  <li><b>1765</b><span>Quito neighbourhoods rebel against new controls</span></li>
   <li><b>1809</b><span>First independence government in Quito</span></li>
+  <li><b>1820</b><span>Guayaquil declares independence</span></li>
   <li><b>1822</b><span>Battle of Pichincha</span></li>
   <li><b>1830</b><span>Ecuador becomes a separate republic</span></li>
+  <li><b>1875</b><span>García Moreno is assassinated</span></li>
   <li><b>1895</b><span>Liberal Revolution</span></li>
+  <li><b>1908</b><span>Guayaquil–Quito railway completed</span></li>
+  <li><b>1922</b><span>Workers killed in Guayaquil</span></li>
   <li><b>1942</b><span>Rio Protocol with Peru</span></li>
+  <li><b>1964</b><span>Agrarian Reform Law</span></li>
   <li><b>1972</b><span>Major oil exports begin</span></li>
   <li><b>1979</b><span>Return to democracy</span></li>
+  <li><b>1990</b><span>National Indigenous uprising</span></li>
+  <li><b>1998</b><span>Peace agreement with Peru</span></li>
   <li><b>2000</b><span>Adoption of the US dollar</span></li>
-  <li><b>2008</b><span>New constitution recognises the rights of nature</span></li>
+  <li><b>2008</b><span>New constitution approved</span></li>
   <li><b>2025</b><span>Noboa re-elected; referendum proposals rejected</span></li>
 </ol>
 
 <h2 id="quiz">Check your understanding</h2>
 <p>Choose one answer for each question, then check your work.</p>
 <form id="quizform">
-  <fieldset data-a="b" data-why="Valdivia is famous for some of the oldest pottery in the Americas."><legend>1. What is the Valdivia culture especially known for?</legend>
-    <label><input type="radio" name="q1" id="q1a" value="a"> Iron weapons</label>
-    <label><input type="radio" name="q1" id="q1b" value="b"> Very early pottery</label>
-    <label><input type="radio" name="q1" id="q1c" value="c"> Stone pyramids</label><p class="fb" aria-live="polite"></p></fieldset>
-  <fieldset data-a="c" data-why="Atahualpa and Huáscar fought for power before the Spanish arrived."><legend>2. What weakened the Inca Empire just before the Spanish conquest?</legend>
-    <label><input type="radio" name="q2" id="q2a" value="a"> A war with Colombia</label>
-    <label><input type="radio" name="q2" id="q2b" value="b"> The loss of the Galápagos</label>
-    <label><input type="radio" name="q2" id="q2c" value="c"> A civil war between two brothers</label><p class="fb" aria-live="polite"></p></fieldset>
-  <fieldset data-a="a" data-why="Sucre’s victory at Pichincha in 1822 ended Spanish control of Quito."><legend>3. Which event was decisive for independence?</legend>
-    <label><input type="radio" name="q3" id="q3a" value="a"> The Battle of Pichincha</label>
-    <label><input type="radio" name="q3" id="q3b" value="b"> The Rio Protocol</label>
-    <label><input type="radio" name="q3" id="q3c" value="c"> The Liberal Revolution</label><p class="fb" aria-live="polite"></p></fieldset>
-  <fieldset data-a="b" data-why="Alfaro led the Liberal Revolution and supported public education."><legend>4. Who separated the Church from the state through liberal reforms?</legend>
-    <label><input type="radio" name="q4" id="q4a" value="a"> Gabriel García Moreno</label>
-    <label><input type="radio" name="q4" id="q4b" value="b"> Eloy Alfaro and the Liberals</label>
-    <label><input type="radio" name="q4" id="q4c" value="c"> Juan José Flores</label><p class="fb" aria-live="polite"></p></fieldset>
-  <fieldset data-a="c" data-why="The US dollar replaced the sucre after a serious economic crisis."><legend>5. What changed in 2000?</legend>
-    <label><input type="radio" name="q5" id="q5a" value="a"> Oil was discovered</label>
-    <label><input type="radio" name="q5" id="q5b" value="b"> Ecuador left Gran Colombia</label>
-    <label><input type="radio" name="q5" id="q5c" value="c"> Ecuador adopted the US dollar</label><p class="fb" aria-live="polite"></p></fieldset>
+  <div id="questions"></div>
   <p><button type="submit">Check answers</button><button type="reset">Start again</button></p>
   <p id="score" aria-live="polite"></p>
 </form>
 
 <h3>Write or discuss</h3>
-<p>In about 150 words, answer this question: <em>Which resource or event do you think changed Ecuador the most, and why?</em> Give at least two facts from the article.</p>
+<ol>
+  <li>Which resource (cacao, bananas or oil) do you think changed Ecuador the most? Give at least two facts.</li>
+  <li>Choose one group, such as Indigenous people, Afro-Ecuadorians or women. How did their situation change over time?</li>
+  <li>Why do you think regional differences have been so important?</li>
+</ol>
+
+<h2 id="refs">References and credits</h2>
+<h3>References</h3>
+<ol class="refs">
+  <li id="r1">Ayala Mora, Enrique (2008). <cite lang="es">Resumen de Historia del Ecuador</cite>, 3rd updated edition. Quito: Corporación Editora Nacional. ISBN 978-9978-84-477-9. This is the main source for this article up to 2008.</li>
+  <li id="r2">IFES ElectionGuide. <a href="https://www.electionguide.org/elections/id/4666">Ecuador: 2025 presidential runoff election</a>.</li>
+  <li id="r3">Expreso (2025). <a href="https://www.expreso.ec/actualidad/ecuador-le-dice-no-daniel-noboa-y-las-cuatro-preguntas-de-la-consulta-popular-264717">Ecuador le dice “No” a Daniel Noboa y a las cuatro preguntas de la consulta popular</a> (in Spanish).</li>
+</ol>
+<h3>Further reading</h3>
+<ul class="refs">
+  <li>Ayala Mora, Enrique, ed. (1983–1995). <cite lang="es">Nueva Historia del Ecuador</cite>, 15 volumes. Quito: Corporación Editora Nacional / Grijalbo.</li>
+  <li>UNESCO World Heritage: <a href="https://whc.unesco.org/en/list/2/">City of Quito</a> and <a href="https://whc.unesco.org/en/list/1/">Galápagos Islands</a>.</li>
+</ul>
+<h3>Credits</h3>
+<p>Barry Redmond<br><a href="mailto:info@historyofecuador.com">info@historyofecuador.com</a></p>
 
 <footer>
   <p>The Study Encyclopedia is a learning page and is not connected with any published encyclopedia. Check important dates and figures with your teacher or a library source before using them in formal work.</p>
-  <p>Further study: UNESCO World Heritage pages on <a href="https://whc.unesco.org/en/list/2/">the City of Quito</a> and <a href="https://whc.unesco.org/en/list/1/">the Galápagos Islands</a>.</p>
+  <p><a href="#top">Back to top</a></p>
 </footer>
 </article>
 
@@ -287,6 +407,8 @@ footer{border-top:1px solid var(--rule);margin-top:40px;padding-top:12px;font:.9
 </div>
 
 <script>
+const data=[["What is the Valdivia culture especially known for?", ["Iron weapons", "Very early pottery", "Stone pyramids"], 1, "Valdivia is famous for its early pottery."], ["What weakened the Inca Empire just before the Spanish conquest?", ["A war with Colombia", "The loss of the Galápagos", "A civil war between two brothers"], 2, "Atahualpa and Huáscar fought for power."], ["What were obrajes?", ["Textile workshops", "Religious schools", "Silver mines"], 0, "Obrajes produced cloth, often with forced labour."], ["Which event was decisive for independence?", ["The Battle of Pichincha", "The Rio Protocol", "The Liberal Revolution"], 0, "Sucre’s victory in 1822 was decisive."], ["Who could vote in the early republic?", ["All adults", "A small group of property-owning men", "Only soldiers"], 1, "Most people were excluded from voting."], ["Who led the Liberal Revolution?", ["Gabriel García Moreno", "Eloy Alfaro", "Juan José Flores"], 1, "Alfaro led the revolution that began in 1895."], ["Why did the cacao economy collapse around 1920?", ["Falling prices and plant disease", "A volcanic eruption", "A ban on chocolate"], 0, "Prices fell and disease damaged the plantations."], ["What did the Rio Protocol of 1942 do?", ["Created Gran Colombia", "Ended slavery", "Gave Peru large areas of disputed Amazon land"], 2, "It followed Ecuador’s defeat in 1941."], ["Which export began on a large scale in 1972?", ["Oil", "Bananas", "Cacao"], 0, "Oil changed the economy and the state."], ["What changed in 2000?", ["Oil was discovered", "Women got the vote", "Ecuador adopted the US dollar"], 2, "The dollar replaced the sucre after a serious crisis."]];
+document.getElementById('questions').innerHTML=data.map(([q,options,right,why],n)=>`<fieldset data-a="${right}" data-why="${why}"><legend>${n+1}. ${q}</legend>${options.map((o,i)=>`<label><input type="radio" name="q${n+1}" id="q${n+1}-${i}" value="${i}"> ${o}</label>`).join('')}<p class="fb" aria-live="polite"></p></fieldset>`).join('');
 const form=document.getElementById('quizform'),sets=[...form.querySelectorAll('fieldset')],score=document.getElementById('score');
 function clear(){sets.forEach(s=>{const f=s.querySelector('.fb');f.textContent='';f.className='fb'});score.textContent=''}
 form.addEventListener('submit',e=>{e.preventDefault();clear();let n=0;
