@@ -1,0 +1,19 @@
+[
+  {
+    "slug": "home",
+    "header": "historyofecuador.com",
+    "url": "https://historyofecuador.com/",
+    "type": "website",
+    "title": "History of Ecuador",
+    "line": "About 12,000 years, from the first peoples to today",
+    "description": "A lesson on the history of Ecuador in clear B2 English, with key words, a timeline, references and a short quiz."
+  },
+  {
+    "slug": "quito-insurrection-1765",
+    "url": "https://historyofecuador.com/articles/quito-insurrection-1765",
+    "type": "article",
+    "title": "The Quito Insurrection of 1765",
+    "line": "Late colonial Quito, 1765–1766",
+    "description": "How royal control of cane liquor and the sales tax united the people of Quito in 1765, and why their alliance did not last."
+  }
+]
