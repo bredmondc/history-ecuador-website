@@ -19,7 +19,7 @@ const tags = card => {
   return `<!-- Link preview: made by share/generator, see its README -->
 <link rel="canonical" href="${card.url}">
 <meta property="og:type" content="${card.type}">
-<meta property="og:site_name" content="The Study Encyclopedia">
+<meta property="og:site_name" content="History of Ecuador">
 <meta property="og:locale" content="en_US">
 <meta property="og:url" content="${card.url}">
 <meta property="og:title" content="${esc(card.title)}">
@@ -38,7 +38,8 @@ const tags = card => {
     const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
     for (const card of cards) {
       await page.goto(pathToFileURL(path.join(__dirname, 'card.html')).href);
-      const problem = await page.evaluate(async ({ title, line }) => {
+      const problem = await page.evaluate(async ({ title, line, header }) => {
+        if (header) document.querySelector('header').textContent = header;
         const h1 = document.querySelector('h1');
         const text = document.querySelector('main');
         h1.textContent = title;
